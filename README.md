@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./header.svg" width="100%" alt="Animated sunset over the sea" />
+</p>
 # Hi, I'm Zachary Beall
 
 I build customer-service chatbots and the LLM services behind them. I'm the sole engineer for Royal Caribbean Group's guest webchat: 20+ production chatbots on LivePerson, backed by a RAG service that answers what the scripted flows can't. About 250K conversations a month. Before that I was a data engineer at JPMorgan Chase.
